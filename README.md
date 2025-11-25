@@ -17,16 +17,7 @@ been rewritten without the need for the D3 dependency. New features include a fu
 Fuse.js, non-overlapping blips on the radar, and a reworked tag filter on the homepage.
 
 To migrate from the old version please migrate your `package.json`'s scripts and create a
-new `config.json` based on the documentation below. You can find a reference implementation in
-our [repo](https://github.com/AOEpeople/techradar). The old version is still available in the `v3`
-branch.
-
-Version 4.0.0 also removes the .html extension from the URLs. If you want to support the old URLs,
-we recommend to add a redirect rule. For nginx, you can use the following rule:
-
-```nginx
-rewrite ^/techradar/(.+)\.html$ /techradar/$1/ permanent;
-```
+new `config.json` based on the documentation below. 
 
 ## Create your own radar
 
